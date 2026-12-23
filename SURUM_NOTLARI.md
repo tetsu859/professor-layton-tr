@@ -4,11 +4,12 @@
 
 - Üç bulmacanın cevabı artık Türkçe: 115, 117 ve 140. Resimleri, soruları ve ipuçları da buna göre yenilendi.
 - Sürahi ve nehir bulmacalarındaki yazılar ile gazete başlığı Türkçe.
+- Ara videoların altyazıları Türkçe (11 video); sesler İngilizce.
 - Bulmacalarda not alırken kalem artık ince çizgi çekiyor. v1.0'da kalem çizgi yerine "ü" harfi basıyordu.
 
 **Gereken ROM:** Professor Layton and the Curious Village (USA), SHA-1 `dd2841e98b0301831c617e401d8400f7adc394b0`
 
-**Yamalı ROM:** SHA-1 `ddaa99a844f27d1c914c1b595ac050999179e9ec`
+**Yamalı ROM:** SHA-1 `68ae7c0379319ff26f232a5ce0dea43344aafc53`
 
 **Yama dosyası:** `patch/Professor Layton TR v1.1.xdelta`
 

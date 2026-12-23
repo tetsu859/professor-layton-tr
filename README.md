@@ -23,7 +23,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Avrupa sürümü (A5FP), Japonca sürüm ya da önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `ddaa99a844f27d1c914c1b595ac050999179e9ec`
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `68ae7c0379319ff26f232a5ce0dea43344aafc53`
 
 ## İndirme
 
@@ -80,11 +80,11 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 - 76 numaralı bulmacanın cevabı İngilizce. Kelime oyunu resimlere bağlı olduğu için Türkçeleştirilemedi, soru metninde kelimelerin anlamı açıklanıyor.
 - Bazı küçük resimlerde İngilizce yazı kaldı: Wi-Fi gazete ekranları ve Bulmaca Dizini'ndeki küçük bulmaca resimleri.
-- Ara videolardaki konuşmalar ve videoya gömülü altyazılar İngilizce.
+- Ara videoların sesi İngilizce; konuşmalar Türkçe altyazılı.
 
 ## Test
 
-melonDS ile oyunun başı oynandı: başlık, açılış, ilk bulmacalar (1, 2, 4, 6, 7), bavul, günlük, gizemler, bulmaca dizini, kayıt. v1.1'de değişen 115, 117 ve 140 numaralı bulmacalar deneme sürümünde açılıp Türkçe cevaplarıyla çözüldü.
+melonDS ile oyunun başı oynandı: başlık, açılış, ilk bulmacalar (1, 2, 4, 6, 7), bavul, günlük, gizemler, bulmaca dizini, kayıt. v1.1'de değişen 115, 117 ve 140 numaralı bulmacalar deneme sürümünde açılıp Türkçe cevaplarıyla çözüldü. Altyazılı 11 ara video ekransız emülatörde tek tek açılıp baştan sona izlendi; hikâyedeki yerlerinde ve gerçek DS'te görülmedi.
 
 Oyun içinde henüz görülmeyenler: sonraki bölümler ve onlardaki bulmacalar. Gerçek konsolda (flaş kart), DSi'de ve 3DS'te denenmedi. İlerleyen bölümlerden gelen bildirimler özellikle değerli.
 
@@ -104,7 +104,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
-- **v1.1** (23.12.2026): üç bulmacanın cevabı ve küçük resimler Türkçe, not kalemi düzeldi
+- **v1.1** (23.12.2026): üç bulmacanın cevabı ve küçük resimler Türkçe, ara videolar Türkçe altyazılı, not kalemi düzeldi
 - **v1.0** (10.12.2026): ilk sürüm
 
 Ayrıntılar [SURUM_NOTLARI.md](SURUM_NOTLARI.md) dosyasında.
