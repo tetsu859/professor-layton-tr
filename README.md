@@ -2,7 +2,7 @@
 
 Nintendo DS oyunu **Professor Layton and the Curious Village** (ABD) için ticari olmayan, tam Türkçe hayran çevirisi.
 
-**Sürüm:** v1.0, 10.12.2026
+**Sürüm:** v1.1, 23.12.2026
 
 Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
 
@@ -23,7 +23,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Avrupa sürümü (A5FP), Japonca sürüm ya da önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `80d3836c8c90c4ccf455cb5aac1b2eee041ac0f6`
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `ddaa99a844f27d1c914c1b595ac050999179e9ec`
 
 ## İndirme
 
@@ -46,8 +46,11 @@ ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır, hiçbi
 - **Linux / macOS:** şu komutla:
 
 ```
-xdelta3 -d -s "Professor Layton and the Curious Village (USA).nds" "Professor Layton TR v1.0.xdelta" "Professor Layton (TR).nds"
+xdelta3 -d -s "Professor Layton and the Curious Village (USA).nds" "Professor Layton TR v1.1.xdelta" "Professor Layton (TR).nds"
 ```
+
+### v1.0'dan güncelleme
+v1.0'ı kurduysanız küçük güncelleme yamasını o ROM'a uygulayabilirsiniz: `Professor Layton TR v1.0 - v1.1 (güncelleme).xdelta`. Yalnız v1.0 Türkçe ROM'a uygulanır (SHA-1 `80d3836c8c90c4ccf455cb5aac1b2eee041ac0f6`). Emin değilseniz temiz ROM'a tam yamayı uygulayın.
 
 ## Neler çevrildi
 
@@ -75,13 +78,13 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 ## Bilinen eksikler
 
-- Dört bulmacanın cevabı İngilizce (76, 115, 117, 140). Kelime oyunu resimlere bağlı olduğu için Türkçeleştirilemedi, soru metninde kelimelerin anlamı açıklanıyor.
-- Birkaç küçük resimde İngilizce yazı kaldı (sürahi ve nehir bulmacaları, Wi-Fi gazete ekranları).
-- Ara videolarda konuşmalar İngilizce ve altyazısız, orijinal oyunda da altyazı yok.
+- 76 numaralı bulmacanın cevabı İngilizce. Kelime oyunu resimlere bağlı olduğu için Türkçeleştirilemedi, soru metninde kelimelerin anlamı açıklanıyor.
+- Bazı küçük resimlerde İngilizce yazı kaldı: Wi-Fi gazete ekranları ve Bulmaca Dizini'ndeki küçük bulmaca resimleri.
+- Ara videolardaki konuşmalar ve videoya gömülü altyazılar İngilizce.
 
 ## Test
 
-melonDS ile oyunun başı oynandı: başlık, açılış, ilk bulmacalar (1, 2, 4, 6, 7), bavul, günlük, gizemler, bulmaca dizini, kayıt.
+melonDS ile oyunun başı oynandı: başlık, açılış, ilk bulmacalar (1, 2, 4, 6, 7), bavul, günlük, gizemler, bulmaca dizini, kayıt. v1.1'de değişen 115, 117 ve 140 numaralı bulmacalar deneme sürümünde açılıp Türkçe cevaplarıyla çözüldü.
 
 Oyun içinde henüz görülmeyenler: sonraki bölümler ve onlardaki bulmacalar. Gerçek konsolda (flaş kart), DSi'de ve 3DS'te denenmedi. İlerleyen bölümlerden gelen bildirimler özellikle değerli.
 
@@ -101,6 +104,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
+- **v1.1** (23.12.2026): üç bulmacanın cevabı ve küçük resimler Türkçe, not kalemi düzeldi
 - **v1.0** (10.12.2026): ilk sürüm
 
 Ayrıntılar [SURUM_NOTLARI.md](SURUM_NOTLARI.md) dosyasında.
@@ -116,7 +120,8 @@ Bütün yamalar, ekran görüntüleri ve tarayıcıda yamalama: **[https://tetsu
 | Oyun | Sürüm | Depo |
 |---|---|---|
 | Trace Memory | v1.0 | [trace-memory-tr](https://github.com/tetsu859/trace-memory-tr) |
-| Professor Layton and the Curious Village | v1.0 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
-| Tomodachi Collection | v1.0 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
+| Professor Layton and the Curious Village | v1.1 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
+| Tomodachi Collection | v1.1 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
 | Hotel Dusk: Room 215 | v1.0 | [hotel-dusk-tr](https://github.com/tetsu859/hotel-dusk-tr) |
 | Chrono Trigger | v0.9 (test sürümü) | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
+| Pokémon Black | v0.3.3 (beta) | [pokemon-black-tr](https://github.com/tetsu859/pokemon-black-tr) |
